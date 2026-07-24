@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Ali Helmy | AI Engineer & ML Developer</title>
+    <meta name="description" content="Portfolio of Ahmed Ali Helmy - AI Engineer, Machine Learning Developer, and Deep Learning Enthusiast specializing in AI Solutions, RAG Applications, and Computer Vision.">
+    <meta name="keywords" content="Ahmed Ali Helmy, AI Engineer, Machine Learning, Deep Learning, Data Science, RAG, Python, TensorFlow, Computer Vision, Cairo Egypt">
+    <meta name="author" content="Ahmed Ali Helmy">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Ahmed Ali Helmy | AI Engineer & ML Developer">
+    <meta property="og:description" content="AI Engineer passionate about transforming data into intelligent solutions through Machine Learning, Deep Learning, and AI-powered applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/ahmedalii53">
+    <meta property="og:image" content="assets/images/ahmed-portrait.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- AI Neural Network Background Canvas -->
+    <canvas id="hero-canvas" class="hero-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                <span class="logo-text">Ahmed<span class="highlight">.AI</span></span>
+            </a>
+
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user-gear"></i> About</a></li>
+                    <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code-branch"></i> Skills</a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                    <li><a href="#journey" class="nav-link"><i class="fa-solid fa-route"></i> Journey</a></li>
+                    <li><a href="#services" class="nav-link"><i class="fa-solid fa-cubes-stacked"></i> Services</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Mode">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge glow-pulse">
+                        <span class="status-dot"></span>
+                        <span>Open for Internships & Junior Roles</span>
+                    </div>
+
+                    <h1 class="hero-name">
+                        Ahmed Ali <span class="gradient-text">Helmy</span>
+                    </h1>
+
+                    <h2 class="hero-title">
+                        <span class="typing-prefix">I am an </span>
+                        <span id="typing-text" class="typing-text"></span>
+                        <span class="cursor">&nbsp;</span>
+                    </h2>
+
+                    <p class="hero-intro">
+                        AI Engineer passionate about transforming data into intelligent solutions through Machine Learning, Deep Learning, and AI-powered applications. I enjoy building practical systems that solve real-world problems and continuously expanding my expertise in modern AI technologies.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-glow">
+                            <span>View Projects</span> <i class="fa-solid fa-arrow-down-long"></i>
+                        </a>
+                        <button id="cv-download-btn" class="btn btn-secondary">
+                            <span>Download CV</span> <i class="fa-solid fa-file-arrow-down"></i>
+                        </button>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Contact Me</span> <i class="fa-solid fa-comments"></i>
+                        </a>
+                    </div>
+
+                    <!-- Quick Metrics Bar -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">AI Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="99">0</span><span class="stat-plus">%</span>
+                            <span class="stat-label">Max R² Score</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Pro Programs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="portrait-card glass-card hover-lift">
+                        <div class="portrait-wrapper">
+                            <img src="assets/images/ahmed-portrait.jpg" alt="Ahmed Ali Helmy - AI Engineer" class="portrait-img">
+                            <div class="portrait-overlay"></div>
+                            <div class="tech-tag tag-1"><i class="fa-brands fa-python"></i> Python</div>
+                            <div class="tech-tag tag-2"><i class="fa-solid fa-network-wired"></i> Deep Learning</div>
+                            <div class="tech-tag tag-3"><i class="fa-solid fa-robot"></i> RAG & Gemini</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-user"></i> GET TO KNOW ME</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-icon-wrapper">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3>Professional Profile</h3>
+                        <p class="about-text">
+                            I am an AI Engineer with a strong foundation in Machine Learning, Deep Learning, and Data Science. My experience includes developing intelligent applications using Python, TensorFlow, Scikit-learn, and modern AI frameworks.
+                        </p>
+                        <p class="about-text">
+                            I enjoy building practical, scalable solutions that convert data into actionable insights while continuously learning emerging technologies. I am currently seeking internship and junior opportunities where I can contribute, grow, and create meaningful impact through Artificial Intelligence.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-pill"><i class="fa-solid fa-check"></i> ML Model Architecture</div>
+                            <div class="highlight-pill"><i class="fa-solid fa-check"></i> Computer Vision</div>
+                            <div class="highlight-pill"><i class="fa-solid fa-check"></i> RAG Systems & LLMs</div>
+                            <div class="highlight-pill"><i class="fa-solid fa-check"></i> Data Engineering & EDA</div>
+                        </div>
+                    </div>
+
+                    <div class="about-info-card glass-card">
+                        <h3>Quick Information</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-user-tag"></i> Role:</span>
+                                <span class="info-value">AI Engineer & ML Developer</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-graduation-cap"></i> Degree:</span>
+                                <span class="info-value">B.Sc. Computer Science</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-location-dot"></i> Location:</span>
+                                <span class="info-value">Cairo, Egypt</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-envelope"></i> Email:</span>
+                                <span class="info-value"><a href="mailto:ahmed2212ali@gmail.com">ahmed2212ali@gmail.com</a></span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                                <span class="info-value"><a href="tel:+201014861664">+20 1014861664</a></span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-circle-check"></i> Availability:</span>
+                                <span class="info-value highlight-emerald">Open to Internships / Junior Roles</span>
+                            </li>
+                        </ul>
+                        <div class="social-quick-links">
+                            <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="social-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/ahmedhelmy3" target="_blank" rel="noopener" class="social-link" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="mailto:ahmed2212ali@gmail.com" class="social-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & TRAINING SECTION -->
+        <section id="education" class="section reveal-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-graduation-cap"></i> ACADEMIC & TRAINING</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Professional Training</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="education-grid">
+                    <!-- Academic Card -->
+                    <div class="edu-card glass-card hover-lift main-edu">
+                        <div class="edu-badge"><i class="fa-solid fa-university"></i> Academic Degree</div>
+                        <div class="edu-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3 class="edu-title">Bachelor's Degree in Computer Science</h3>
+                        <h4 class="edu-institution"><i class="fa-solid fa-building-columns"></i> Aswan University</h4>
+                        <p class="edu-desc">
+                            Solid foundation in Computer Science fundamentals, Algorithms, Data Structures, Software Engineering principles, Database Management, and Artificial Intelligence fundamentals.
+                        </p>
+                    </div>
+
+                    <!-- Professional Training Badges -->
+                    <div class="training-list">
+                        <div class="training-card glass-card hover-lift">
+                            <div class="training-icon"><i class="fa-solid fa-brain"></i></div>
+                            <div class="training-details">
+                                <h3>NTI Machine Learning & Deep Learning Program</h3>
+                                <p class="training-org">National Telecommunication Institute (NTI)</p>
+                                <p class="training-info">Intensive specialized program covering statistical machine learning models, neural network architectures, hyperparameter optimization, and computer vision implementation.</p>
+                            </div>
+                        </div>
+
+                        <div class="training-card glass-card hover-lift">
+                            <div class="training-icon"><i class="fa-brands fa-python"></i></div>
+                            <div class="training-details">
+                                <h3>Tech Creativa Aswan – Python Development</h3>
+                                <p class="training-org">Tech Creativa</p>
+                                <p class="training-info">Advanced Python programming, object-oriented software engineering, clean code principles, data analysis pipelines, and automated workflow scripts.</p>
+                            </div>
+                        </div>
+
+                        <div class="training-card glass-card hover-lift">
+                            <div class="training-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="training-details">
+                                <h3>McKinsey Forward Program</h3>
+                                <p class="training-org">McKinsey & Company</p>
+                                <p class="training-info">Elite professional leadership training focused on structured problem solving, practical business communication, agile thinking, and digital transformation strategy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-code"></i> TECHNICAL EXPERTISE</span>
+                    <h2 class="section-title">Skills & <span class="gradient-text">Tech Stack</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <!-- Skills Category 1: Languages -->
+                    <div class="skill-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill"><i class="fa-brands fa-python skill-icon python"></i> Python</div>
+                            <div class="skill-pill"><i class="fa-solid fa-c skill-icon cplus"></i> C++</div>
+                            <div class="skill-pill"><i class="fa-brands fa-java skill-icon java"></i> Java</div>
+                            <div class="skill-pill"><i class="fa-brands fa-html5 skill-icon html"></i> HTML5</div>
+                            <div class="skill-pill"><i class="fa-brands fa-css3-alt skill-icon css"></i> CSS3</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 2: Core AI & Data Science -->
+                    <div class="skill-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>Artificial Intelligence & ML</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill"><i class="fa-solid fa-robot"></i> Machine Learning</div>
+                            <div class="skill-pill"><i class="fa-solid fa-diagram-project"></i> Deep Learning</div>
+                            <div class="skill-pill"><i class="fa-solid fa-chart-pie"></i> Data Analysis</div>
+                            <div class="skill-pill"><i class="fa-solid fa-broom"></i> Data Cleaning</div>
+                            <div class="skill-pill"><i class="fa-solid fa-sliders"></i> Feature Engineering</div>
+                            <div class="skill-pill"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA (Data Analysis)</div>
+                            <div class="skill-pill"><i class="fa-solid fa-gears"></i> Model Training</div>
+                            <div class="skill-pill"><i class="fa-solid fa-bullseye"></i> Model Evaluation</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 3: Libraries & Frameworks -->
+                    <div class="skill-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-cubes"></i>
+                            <h3>Libraries & Frameworks</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill"><i class="fa-solid fa-microchip tf-icon"></i> TensorFlow</div>
+                            <div class="skill-pill"><i class="fa-solid fa-layer-group"></i> Keras</div>
+                            <div class="skill-pill"><i class="fa-solid fa-brain"></i> Scikit-learn</div>
+                            <div class="skill-pill"><i class="fa-solid fa-table"></i> Pandas</div>
+                            <div class="skill-pill"><i class="fa-solid fa-calculator"></i> NumPy</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 4: Data Visualization -->
+                    <div class="skill-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <h3>Data Visualization</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill"><i class="fa-solid fa-chart-area"></i> Matplotlib</div>
+                            <div class="skill-pill"><i class="fa-solid fa-chart-column"></i> Seaborn</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 5: Generative AI & RAG -->
+                    <div class="skill-category glass-card highlight-category">
+                        <div class="category-header">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h3>AI Technologies & RAG</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill highlight-pill"><i class="fa-solid fa-sparkles"></i> Google Gemini</div>
+                            <div class="skill-pill highlight-pill"><i class="fa-solid fa-link"></i> LangChain</div>
+                            <div class="skill-pill highlight-pill"><i class="fa-solid fa-face-smile"></i> HuggingFace Embeddings</div>
+                            <div class="skill-pill highlight-pill"><i class="fa-solid fa-database"></i> ChromaDB (Vector DB)</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 6: Developer Tools & Libraries -->
+                    <div class="skill-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-toolbox"></i>
+                            <h3>Tools & Ecosystem</h3>
+                        </div>
+                        <div class="skills-grid">
+                            <div class="skill-pill"><i class="fa-solid fa-code"></i> VS Code</div>
+                            <div class="skill-pill"><i class="fa-solid fa-book"></i> Jupyter Notebook</div>
+                            <div class="skill-pill"><i class="fa-brands fa-google"></i> Google Colab</div>
+                            <div class="skill-pill"><i class="fa-solid fa-desktop"></i> Gradio</div>
+                            <div class="skill-pill"><i class="fa-solid fa-eye"></i> OpenCV</div>
+                            <div class="skill-pill"><i class="fa-solid fa-font"></i> EasyOCR</div>
+                            <div class="skill-pill"><i class="fa-solid fa-file-pdf"></i> PyMuPDF</div>
+                            <div class="skill-pill"><i class="fa-solid fa-file-word"></i> python-docx</div>
+                            <div class="skill-pill"><i class="fa-solid fa-file-powerpoint"></i> python-pptx</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section reveal-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-folder-open"></i> PORTFOLIO WORK</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                    <button class="filter-btn" data-filter="dl">Deep Learning / CV</button>
+                    <button class="filter-btn" data-filter="rag">GenAI & RAG</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card hover-lift" data-category="ml">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-bank.jpg" alt="Bank Marketing Campaign Prediction" class="project-img">
+                            <div class="project-badge"><i class="fa-solid fa-bullseye"></i> 90% Accuracy</div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category-tag">Machine Learning</span>
+                            <h3 class="project-title">Bank Marketing Campaign Prediction</h3>
+                            <p class="project-desc">
+                                Developed a Machine Learning model to predict customer subscription to banking campaigns using telemarketing data. Compared Logistic Regression, Decision Tree, Random Forest, and SVC models, achieving 90% accuracy using Random Forest.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-chip">Python</span>
+                                <span class="tech-chip">Scikit-learn</span>
+                                <span class="tech-chip">Random Forest</span>
+                                <span class="tech-chip">Pandas</span>
+                                <span class="tech-chip">Matplotlib</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-sm btn-primary project-demo-btn" data-project="bank">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Overview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card hover-lift" data-category="ml">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-amazon.jpg" alt="Amazon Sales Analysis & Prediction" class="project-img">
+                            <div class="project-badge"><i class="fa-solid fa-chart-line"></i> 99% R² Score</div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category-tag">Data Science & Regression</span>
+                            <h3 class="project-title">Amazon Sales Analysis & Prediction</h3>
+                            <p class="project-desc">
+                                Analyzed Amazon sales data, performed robust preprocessing, feature engineering, and feature selection, then constructed a Gradient Boosting Regressor model that achieved an outstanding R² Score of 99%.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-chip">Python</span>
+                                <span class="tech-chip">Gradient Boosting</span>
+                                <span class="tech-chip">Pandas</span>
+                                <span class="tech-chip">NumPy</span>
+                                <span class="tech-chip">Seaborn</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-sm btn-primary project-demo-btn" data-project="amazon">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Overview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card hover-lift" data-category="dl">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-sign.jpg" alt="Real-Time Sign Language Recognition" class="project-img">
+                            <div class="project-badge"><i class="fa-solid fa-video"></i> Real-Time CNN</div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category-tag">Computer Vision & Deep Learning</span>
+                            <h3 class="project-title">Real-Time Sign Language Recognition</h3>
+                            <p class="project-desc">
+                                Developed a CNN-based application capable of recognizing British Sign Language (BSL) gestures in real time using TensorFlow, Keras, and OpenCV with smooth camera feed processing.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-chip">TensorFlow</span>
+                                <span class="tech-chip">Keras</span>
+                                <span class="tech-chip">OpenCV</span>
+                                <span class="tech-chip">CNN</span>
+                                <span class="tech-chip">Python</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-sm btn-primary project-demo-btn" data-project="sign">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Overview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card hover-lift" data-category="rag">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-rag.jpg" alt="AI Quiz Generator using RAG" class="project-img">
+                            <div class="project-badge highlight-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> RAG & Gemini</div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category-tag">Generative AI & LLMs</span>
+                            <h3 class="project-title">AI Quiz Generator using RAG</h3>
+                            <p class="project-desc">
+                                Built an AI-powered quiz generation platform using Retrieval-Augmented Generation (RAG) and Google Gemini. Supports PDF, DOCX, PPTX, TXT, images with EasyOCR extraction, semantic vector search via ChromaDB, and custom quiz generation via Gradio.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-chip">Google Gemini</span>
+                                <span class="tech-chip">LangChain</span>
+                                <span class="tech-chip">ChromaDB</span>
+                                <span class="tech-chip">EasyOCR</span>
+                                <span class="tech-chip">Gradio</span>
+                                <span class="tech-chip">PyMuPDF</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-sm btn-primary project-demo-btn" data-project="rag">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Overview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFESSIONAL JOURNEY TIMELINE SECTION -->
+        <section id="journey" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-route"></i> CAREER EVOLUTION</span>
+                    <h2 class="section-title">Professional Journey & <span class="gradient-text">Training Timeline</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-brain"></i></div>
+                        <div class="timeline-content glass-card hover-lift">
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> Professional Training</div>
+                            <h3 class="timeline-title">NTI Machine Learning & Deep Learning Program</h3>
+                            <h4 class="timeline-subtitle">National Telecommunication Institute</h4>
+                            <p class="timeline-text">
+                                Intensive program mastering key ML algorithms (Supervised & Unsupervised Learning), Deep Neural Networks, Computer Vision models, model validation, and deployment practices.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Machine Learning</span>
+                                <span>Deep Learning</span>
+                                <span>TensorFlow</span>
+                                <span>Model Optimization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-brands fa-python"></i></div>
+                        <div class="timeline-content glass-card hover-lift">
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> Specialized Program</div>
+                            <h3 class="timeline-title">Tech Creativa Python Program</h3>
+                            <h4 class="timeline-subtitle">Tech Creativa Aswan</h4>
+                            <p class="timeline-text">
+                                Specialized in core and advanced Python development, Data Structures, OOP, file parsing, and building practical data analysis & processing scripts.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Python Core</span>
+                                <span>OOP</span>
+                                <span>Data Cleaning</span>
+                                <span>Scripting</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="timeline-content glass-card hover-lift">
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> Leadership Training</div>
+                            <h3 class="timeline-title">McKinsey Forward Program</h3>
+                            <h4 class="timeline-subtitle">McKinsey & Company</h4>
+                            <p class="timeline-text">
+                                Developed essential future-ready leadership skills, logical problem solving under uncertainty, structured analytical communication, and agile project execution.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Problem Solving</span>
+                                <span>Business Communication</span>
+                                <span>Agile Mindset</span>
+                                <span>Digital Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 (Future Node) -->
+                    <div class="timeline-item future-node">
+                        <div class="timeline-dot future-dot"><i class="fa-solid fa-plus"></i></div>
+                        <div class="timeline-content glass-card future-card">
+                            <div class="timeline-date"><i class="fa-solid fa-rocket"></i> Next Chapter</div>
+                            <h3 class="timeline-title">Your Organization Here</h3>
+                            <h4 class="timeline-subtitle">AI Engineering Internship / Junior AI Developer</h4>
+                            <p class="timeline-text">
+                                Ready to bring my skills in Machine Learning, RAG, and Computer Vision to deliver impactful AI solutions in a collaborative team.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="section reveal-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-cubes-stacked"></i> WHAT I OFFER</span>
+                    <h2 class="section-title">AI & Data Science <span class="gradient-text">Services</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card glass-card hover-lift">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <h3>Machine Learning Model Development</h3>
+                        <p>
+                            End-to-end ML solutions including dataset preprocessing, feature engineering, model selection, hyperparameter tuning, evaluation, and deployment.
+                        </p>
+                    </div>
+
+                    <div class="service-card glass-card hover-lift">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>AI Application Development</h3>
+                        <p>
+                            Building interactive AI tools using RAG, Google Gemini, LangChain, vector databases (ChromaDB), and web interfaces with Gradio & Python APIs.
+                        </p>
+                    </div>
+
+                    <div class="service-card glass-card hover-lift">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </div>
+                        <h3>Data Analysis & Visualization</h3>
+                        <p>
+                            Comprehensive exploratory data analysis (EDA), data cleaning, pattern discovery, and clear interactive chart visualization using Pandas, Matplotlib, and Seaborn.
+                        </p>
+                    </div>
+
+                    <div class="service-card glass-card hover-lift">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3>Deep Learning Solutions</h3>
+                        <p>
+                            Designing and training CNNs and Neural Networks for image classification, gesture recognition, and real-time computer vision tasks with OpenCV & TensorFlow.
+                        </p>
+                    </div>
+
+                    <div class="service-card glass-card hover-lift span-full-service">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3>AI Consultation</h3>
+                        <p>
+                            Assessing AI project feasibility, selecting the right machine learning architectures, evaluating frameworks, and guiding smart data strategy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREER OBJECTIVE SECTION -->
+        <section id="objective" class="section reveal-section">
+            <div class="container">
+                <div class="objective-card glass-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <span class="section-subtitle"><i class="fa-solid fa-compass"></i> MISSION STATEMENT</span>
+                    <h2 class="objective-heading">Career Objective</h2>
+                    <blockquote class="objective-text">
+                        "To leverage Artificial Intelligence and Machine Learning to build innovative, scalable, and impactful solutions that solve real-world problems while continuously expanding my technical expertise and contributing to cutting-edge AI projects."
+                    </blockquote>
+                    <div class="objective-author">
+                        <span class="author-name">Ahmed Ali Helmy</span>
+                        <span class="author-title">AI Engineer & Developer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section reveal-section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-envelope"></i> GET IN TOUCH</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Column -->
+                    <div class="contact-info">
+                        <div class="info-card glass-card hover-lift">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-content">
+                                <h4>Email Me</h4>
+                                <a href="mailto:ahmed2212ali@gmail.com" class="info-link">ahmed2212ali@gmail.com</a>
+                                <button class="copy-btn" data-copy="ahmed2212ali@gmail.com" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="info-card glass-card hover-lift">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-content">
+                                <h4>Call Me</h4>
+                                <a href="tel:+201014861664" class="info-link">+20 1014861664</a>
+                                <button class="copy-btn" data-copy="+201014861664" title="Copy Phone"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="info-card glass-card hover-lift">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-content">
+                                <h4>Location</h4>
+                                <p class="info-text">Cairo, Egypt</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Platforms Grid -->
+                        <div class="social-channels glass-card">
+                            <h4>Connect On Social Media</h4>
+                            <div class="social-grid">
+                                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" class="social-badge github">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/in/ahmedhelmy3" target="_blank" rel="noopener" class="social-badge linkedin">
+                                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                                </a>
+                                <a href="https://youtube.com" target="_blank" rel="noopener" class="social-badge youtube">
+                                    <i class="fa-brands fa-youtube"></i> YouTube
+                                </a>
+                                <a href="https://facebook.com" target="_blank" rel="noopener" class="social-badge facebook">
+                                    <i class="fa-brands fa-facebook"></i> Facebook
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-wrapper glass-card">
+                        <h3>Send Me a Message</h3>
+                        <p class="form-subtext">Have a project idea, opportunity, or question? Send a message and I will reply as soon as possible.</p>
+                        
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Your Name <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user"></i>
+                                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-tag"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Opportunity / Inquiry">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fa-solid fa-comment-dots"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" id="form-submit-btn" class="btn btn-primary btn-block btn-glow">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                    <span class="logo-text">Ahmed<span class="highlight">.AI</span></span>
+                </a>
+                <p class="footer-tagline">Building Intelligent Solutions with Machine Learning & AI.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Journey</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/ahmedalii53" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ahmedhelmy3" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:ahmed2212ali@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ahmed Ali Helmy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Project Overview Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card">
+            <button id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+            <div id="modal-body" class="modal-body">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Download Modal -->
+    <div id="cv-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card cv-modal-content">
+            <button id="cv-modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="cv-modal-body">
+                <div class="cv-modal-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <h3>Ahmed Ali Helmy - Curriculum Vitae</h3>
+                <p>Select your preferred format to view or download:</p>
+                <div class="cv-modal-actions">
+                    <button class="btn btn-primary" id="cv-preview-btn">
+                        <i class="fa-solid fa-eye"></i> Quick View Resume Summary
+                    </button>
+                    <a href="mailto:ahmed2212ali@gmail.com?subject=Request%20CV%20-%20Ahmed%20Ali%20Helmy" class="btn btn-outline">
+                        <i class="fa-solid fa-envelope"></i> Request Full PDF via Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
